@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Varun 👋
 
-<!--
-**varunkulkarni17/varunkulkarni17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BSc Computer Science Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+💻 Passionate about programming and technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning and improving my development skills.
+
+🛠️ Interested in building real-world projects.
+
+📚 Exploring Data Structures, Algorithms and Software Development.
+
+### 💻 Technical Skills
+
+- **Languages:** C, C++, Java, Python
+- **Web Development:** HTML, CSS, JavaScript
+- **Database:** MySQL
+- **Tools:** Git, GitHub, VS Code
+
+### 🚀 Projects
+
+- Student Management System
+- LiFi Based Smart Security Gate
+- Cancer Ulcer Risk Assessment System
+
+### 🎯 Current Goals
+
+- Improve problem-solving skills.
+- Build practical projects.
+- Contribute to open-source projects.
+- Learn new technologies.
+
+### 📊 GitHub Activity
+
+Thanks for visiting my profile!
+
+**Let's learn, build and grow together.**
